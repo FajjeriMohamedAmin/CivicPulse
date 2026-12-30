@@ -1,6 +1,4 @@
 # CivicPulse
-A parliamentary activity explorer for Tunisia
-# CivicPulse
 
 A parliamentary activity explorer for Tunisia.
 
